@@ -41,6 +41,15 @@ function cacheResponse(event, request, response) {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => undefined));
 }
 
+async function cachedRoute(request) {
+  const cached = await caches.match(request);
+  if (request.mode !== "navigate" || !cached?.redirected) return cached;
+
+  // 預先快取會跟隨轉址。離線導覽只能沿用同一遊戲移除尾斜線後的內容。
+  if (cached.type !== "basic" || cached.url + "/" !== request.url) return undefined;
+  return new Response(cached.body, cached);
+}
+
 async function precache(cache, path) {
   const response = await fetch(path, { cache: "reload" });
   if (!cacheable(response)) return;
@@ -70,11 +79,11 @@ self.addEventListener("fetch", (event) => {
           cacheResponse(event, request, response);
           return response;
         }
-        const cached = await caches.match(request);
-        if (cached) return cached;
-        return response;
+        // 讓瀏覽器接手轉址，避免舊快取蓋掉伺服器的導覽回應。
+        if (response.type === "opaqueredirect" || [301, 302, 303, 307, 308].includes(response.status)) return response;
+        return (await cachedRoute(request)) || response;
       } catch {
-        return (await caches.match(request)) || (navigation ? await caches.match(scoped("/")) : undefined);
+        return (await cachedRoute(request)) || (navigation ? await caches.match(scoped("/")) : undefined);
       }
     })());
     return;
