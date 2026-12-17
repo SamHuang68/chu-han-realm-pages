@@ -36,10 +36,10 @@
 
 # Per-build directory. Contents are _buildManifest.js and _ssgManifest.js;
 # the UUID path changes with the build, so immutable does not pin a later build.
-/_next/static/955cb999-81a1-4b66-af13-9984bd90baec/*
+/_next/static/4cb88bbd-a586-40ee-b6fa-c5ba0dd12392/*
   Cache-Control: public, max-age=31536000, immutable
 
-/chu-han-realm-pages/_next/static/955cb999-81a1-4b66-af13-9984bd90baec/*
+/chu-han-realm-pages/_next/static/4cb88bbd-a586-40ee-b6fa-c5ba0dd12392/*
   Cache-Control: public, max-age=31536000, immutable
 
 # One path segment only. Does not match chunks/, css/, fonts/, or workers.
