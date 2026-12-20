@@ -65,8 +65,8 @@
     "file": "chu-han-realm-pages/_next/static/chunks/gomoku-j-nwj0VY.js",
     "name": "gomoku"
   },
-  "_mahjongSession-BusasWTr.js": {
-    "file": "chu-han-realm-pages/_next/static/chunks/mahjongSession-BusasWTr.js",
+  "_mahjongSession-Bu7bp9j2.js": {
+    "file": "chu-han-realm-pages/_next/static/chunks/mahjongSession-Bu7bp9j2.js",
     "name": "mahjongSession"
   },
   "_navigation-errors-Diy3F-65.js": {
@@ -125,7 +125,7 @@
     "name": "xiangqiSceneConfig"
   },
   "app/GameExperience.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-DixrK_Gb.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-C5vTVuWC.js",
     "name": "GameExperience",
     "src": "app/GameExperience.tsx",
     "isDynamicEntry": true,
@@ -137,7 +137,7 @@
     ]
   },
   "app/GameMusic.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-CaPtwWPS.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-aqPuxYxo.js",
     "name": "GameMusic",
     "src": "app/GameMusic.tsx",
     "isDynamicEntry": true,
@@ -150,7 +150,7 @@
     ]
   },
   "app/MahjongGame.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/MahjongGame-C8YhFqaX.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/MahjongGame-jfI8U5m_.js",
     "name": "MahjongGame",
     "src": "app/MahjongGame.tsx",
     "isDynamicEntry": true,
@@ -160,13 +160,13 @@
       "_PostgameReview-B-1wEGnS.js",
       "_gameMusicRuntime-BPc4_5Io.js",
       "_gatekeepers-B_CnB6nW.js",
-      "_mahjongSession-BusasWTr.js",
+      "_mahjongSession-Bu7bp9j2.js",
       "_useModalFocus-qG2ah_Q9.js",
       "_sitePath-yR_Sue8-.js",
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/MahjongGame.mZhTcAUj.css"
+      "chu-han-realm-pages/_next/static/css/MahjongGame.CCVFZMtY.css"
     ]
   },
   "app/RegisterServiceWorker.tsx": {
@@ -181,7 +181,7 @@
     ]
   },
   "app/XiangqiScene.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/XiangqiScene-Bkh41M7L.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/XiangqiScene-B1BUR_pP.js",
     "name": "XiangqiScene",
     "src": "app/XiangqiScene.tsx",
     "isDynamicEntry": true,
@@ -195,7 +195,7 @@
     ]
   },
   "app/banqi/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-5nIM9RzX.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-hKkWlpzP.js",
     "name": "page",
     "src": "app/banqi/page.tsx",
     "isDynamicEntry": true,
@@ -210,11 +210,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.BPe9niOI.css"
+      "chu-han-realm-pages/_next/static/css/page.oDKgaLjT.css"
     ]
   },
   "app/bigtwo/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-MlecHYhQ.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BNPM3--r.js",
     "name": "page",
     "src": "app/bigtwo/page.tsx",
     "isDynamicEntry": true,
@@ -226,11 +226,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.VfTfHyWa.css"
+      "chu-han-realm-pages/_next/static/css/page.C4WwuUYH.css"
     ]
   },
   "app/billiards/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BA2ZmrlZ.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BHF97AHH.js",
     "name": "page",
     "src": "app/billiards/page.tsx",
     "isDynamicEntry": true,
@@ -244,11 +244,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.lC4CcHmn.css"
+      "chu-han-realm-pages/_next/static/css/page.BoBM-4em.css"
     ]
   },
   "app/brick-breaker/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-DTjmcQSw.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BRTmESme.js",
     "name": "page",
     "src": "app/brick-breaker/page.tsx",
     "isDynamicEntry": true,
@@ -259,11 +259,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.DrFzcCNy.css"
+      "chu-han-realm-pages/_next/static/css/page.3dXNZ_tN.css"
     ]
   },
   "app/chess/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BwHS-FrP.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-TEHNGjLx.js",
     "name": "page",
     "src": "app/chess/page.tsx",
     "isDynamicEntry": true,
@@ -274,11 +274,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.DbH2OsZl.css"
+      "chu-han-realm-pages/_next/static/css/page.BDsuft0o.css"
     ]
   },
   "app/go/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-LfplI0sc.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-B52uMRtd.js",
     "name": "page",
     "src": "app/go/page.tsx",
     "isDynamicEntry": true,
@@ -294,11 +294,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.CACOPJcg.css"
+      "chu-han-realm-pages/_next/static/css/page.Bmj5DEHP.css"
     ]
   },
   "app/gomoku/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-B7-9UTEZ.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-Ce9bekVg.js",
     "name": "page",
     "src": "app/gomoku/page.tsx",
     "isDynamicEntry": true,
@@ -314,11 +314,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.DZsXWNFr.css"
+      "chu-han-realm-pages/_next/static/css/page.UIp77vmP.css"
     ]
   },
   "app/hall-saves.ts": {
-    "file": "chu-han-realm-pages/_next/static/chunks/hall-saves-DDP8UaqF.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/hall-saves-CBYfAIKJ.js",
     "name": "hall-saves",
     "src": "app/hall-saves.ts",
     "isDynamicEntry": true,
@@ -328,7 +328,7 @@
       "_go-Br18yz_U.js",
       "_gomoku-j-nwj0VY.js",
       "_storage-C9LBlacm.js",
-      "_mahjongSession-BusasWTr.js"
+      "_mahjongSession-Bu7bp9j2.js"
     ]
   },
   "app/harbor-city/CityDice3D.tsx": {
@@ -344,7 +344,7 @@
     ]
   },
   "app/harbor-city/CityScene.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/CityScene-Dfdsf1q7.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/CityScene-XQAkhWGc.js",
     "name": "CityScene",
     "src": "app/harbor-city/CityScene.tsx",
     "isDynamicEntry": true,
@@ -359,7 +359,7 @@
     ]
   },
   "app/harbor-city/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-DdXglMi1.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DHAbpmsN.js",
     "name": "page",
     "src": "app/harbor-city/page.tsx",
     "isDynamicEntry": true,
@@ -382,7 +382,7 @@
     ]
   },
   "app/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-4AGrNWQE.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-Cb42W14o.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -404,7 +404,7 @@
     ]
   },
   "app/pixel-dungeon/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-dU7ex8Oj.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-C22soL_D.js",
     "name": "page",
     "src": "app/pixel-dungeon/page.tsx",
     "isDynamicEntry": true,
@@ -415,11 +415,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.Ce_UorWi.css"
+      "chu-han-realm-pages/_next/static/css/page.DmdPyoGe.css"
     ]
   },
   "app/reversi/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-DJXMEQZ7.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-CTsGNV6I.js",
     "name": "page",
     "src": "app/reversi/page.tsx",
     "isDynamicEntry": true,
@@ -430,11 +430,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.BRhLU6GF.css"
+      "chu-han-realm-pages/_next/static/css/page.CCaiEq0N.css"
     ]
   },
   "app/snake/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-B0BvqavH.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-2L31e3zz.js",
     "name": "page",
     "src": "app/snake/page.tsx",
     "isDynamicEntry": true,
@@ -445,11 +445,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.CozbF66o.css"
+      "chu-han-realm-pages/_next/static/css/page.B0A1zHWc.css"
     ]
   },
   "app/sokoban/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BVRpRdMu.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-o3diN81N.js",
     "name": "page",
     "src": "app/sokoban/page.tsx",
     "isDynamicEntry": true,
@@ -461,11 +461,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.mQ8qZoXc.css"
+      "chu-han-realm-pages/_next/static/css/page.BTX4ZY3B.css"
     ]
   },
   "app/space-invaders/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-CDWxmLLq.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BEGF2wDT.js",
     "name": "page",
     "src": "app/space-invaders/page.tsx",
     "isDynamicEntry": true,
@@ -475,11 +475,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.qfUZlYSd.css"
+      "chu-han-realm-pages/_next/static/css/page.DLRYQoMh.css"
     ]
   },
   "app/spirit-maze/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-DM28Op7g2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DA9KsVEC2.js",
     "name": "page",
     "src": "app/spirit-maze/page.tsx",
     "isDynamicEntry": true,
@@ -491,11 +491,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.oY2QX2k-.css"
+      "chu-han-realm-pages/_next/static/css/page.K2VhxCmP.css"
     ]
   },
   "app/sudoku/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BnpRmWdo.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-CEf--uas.js",
     "name": "page",
     "src": "app/sudoku/page.tsx",
     "isDynamicEntry": true,
@@ -507,11 +507,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.Bdou91uO.css"
+      "chu-han-realm-pages/_next/static/css/page.fByn29PL.css"
     ]
   },
   "app/tank-battle/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-Cer_cClw2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DR9VQM-i2.js",
     "name": "page",
     "src": "app/tank-battle/page.tsx",
     "isDynamicEntry": true,
@@ -523,11 +523,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.ByhZAvxV.css"
+      "chu-han-realm-pages/_next/static/css/page.C_qxsfQH.css"
     ]
   },
   "app/tetris/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BTX8jnXk.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-CPyggMc-.js",
     "name": "page",
     "src": "app/tetris/page.tsx",
     "isDynamicEntry": true,
@@ -538,11 +538,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.CQ2TuNO2.css"
+      "chu-han-realm-pages/_next/static/css/page.Bz_E4Fo1.css"
     ]
   },
   "app/texas-holdem/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BxH8XSLa2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-Dw9oAX8n2.js",
     "name": "page",
     "src": "app/texas-holdem/page.tsx",
     "isDynamicEntry": true,
@@ -554,11 +554,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.Dm9P5kxf.css"
+      "chu-han-realm-pages/_next/static/css/page.DXJCdTzK.css"
     ]
   },
   "app/twenty-forty-eight/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BkkqEIvv2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DQOwhuVi2.js",
     "name": "page",
     "src": "app/twenty-forty-eight/page.tsx",
     "isDynamicEntry": true,
@@ -570,11 +570,11 @@
       "_framework-Dm2LD62T.js"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.BU3snoMa.css"
+      "chu-han-realm-pages/_next/static/css/page.CEafC3cE.css"
     ]
   },
   "app/xiangqi/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BoPuVuoE2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DcVw4w6P2.js",
     "name": "page",
     "src": "app/xiangqi/page.tsx",
     "isDynamicEntry": true,
@@ -595,11 +595,11 @@
       "app/XiangqiScene.tsx"
     ],
     "css": [
-      "chu-han-realm-pages/_next/static/css/page.aQ9LPM-y.css"
+      "chu-han-realm-pages/_next/static/css/page.DJlsSlaM.css"
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-DMTi0BzQ.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-jVd9rDkJ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -611,7 +611,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "chu-han-realm-pages/_next/static/chunks/index-N5W6fNeG.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/index-BceFUSY0.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
