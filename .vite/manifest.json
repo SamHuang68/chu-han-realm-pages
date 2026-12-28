@@ -125,7 +125,7 @@
     "name": "xiangqiSceneConfig"
   },
   "app/GameExperience.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-DSAXPMot.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-Baun9YRA.js",
     "name": "GameExperience",
     "src": "app/GameExperience.tsx",
     "isDynamicEntry": true,
@@ -137,7 +137,7 @@
     ]
   },
   "app/GameMusic.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-BQfirH5T.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-BDXCcWI-.js",
     "name": "GameMusic",
     "src": "app/GameMusic.tsx",
     "isDynamicEntry": true,
@@ -150,7 +150,7 @@
     ]
   },
   "app/MahjongGame.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/MahjongGame-C4uj_kgX.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/MahjongGame-CkP0-Yf_.js",
     "name": "MahjongGame",
     "src": "app/MahjongGame.tsx",
     "isDynamicEntry": true,
@@ -359,7 +359,7 @@
     ]
   },
   "app/harbor-city/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BNIdmygO.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BWynF8Tq.js",
     "name": "page",
     "src": "app/harbor-city/page.tsx",
     "isDynamicEntry": true,
@@ -382,7 +382,7 @@
     ]
   },
   "app/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-CDY9764T.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-BU_l92Da.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -574,7 +574,7 @@
     ]
   },
   "app/xiangqi/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-ONLj8cB72.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-CuEBHVVT2.js",
     "name": "page",
     "src": "app/xiangqi/page.tsx",
     "isDynamicEntry": true,
@@ -599,7 +599,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-DxZBPozB.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-6V5WJS0o.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -611,7 +611,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "chu-han-realm-pages/_next/static/chunks/index-DEl7d1Jl.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/index-D5-wUBkG.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
