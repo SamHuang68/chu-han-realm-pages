@@ -125,7 +125,7 @@
     "name": "xiangqiSceneConfig"
   },
   "app/GameExperience.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-Baun9YRA.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameExperience-LCoU6sTP.js",
     "name": "GameExperience",
     "src": "app/GameExperience.tsx",
     "isDynamicEntry": true,
@@ -137,7 +137,7 @@
     ]
   },
   "app/GameMusic.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-BDXCcWI-.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/GameMusic-DQ7LoO1X.js",
     "name": "GameMusic",
     "src": "app/GameMusic.tsx",
     "isDynamicEntry": true,
@@ -359,7 +359,7 @@
     ]
   },
   "app/harbor-city/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BWynF8Tq.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-DW-tXuEr.js",
     "name": "page",
     "src": "app/harbor-city/page.tsx",
     "isDynamicEntry": true,
@@ -382,7 +382,7 @@
     ]
   },
   "app/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-BU_l92Da.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-CrwTZopH.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -574,7 +574,7 @@
     ]
   },
   "app/xiangqi/page.tsx": {
-    "file": "chu-han-realm-pages/_next/static/chunks/page-CuEBHVVT2.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/page-C_YqC4Ex2.js",
     "name": "page",
     "src": "app/xiangqi/page.tsx",
     "isDynamicEntry": true,
@@ -599,7 +599,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-6V5WJS0o.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/layout-segment-context-DNxpAR5F.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -611,7 +611,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "chu-han-realm-pages/_next/static/chunks/index-D5-wUBkG.js",
+    "file": "chu-han-realm-pages/_next/static/chunks/index-BDl5ol8g.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
